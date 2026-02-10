@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toni's Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="display" id="display">0</div>
+
+      <!-- Currency Converter Panel -->
+      <div class="currency-converter">
+        <input type="number" id="amount" placeholder="Amount" value="1" />
+        <select id="currency">
+          <option value="USD_EUR">USD → EUR</option>
+          <option value="EUR_USD">EUR → USD</option>
+          <option value="USD_GBP">USD → GBP</option>
+          <option value="GBP_USD">GBP → USD</option>
+        </select>
+        <button id="convert">Convert</button>
+        <div id="conversionResult"></div>
+      </div>
+
+      <!-- Calculator Buttons -->
+      <div class="buttons">
+        <button class="btn gray" id="clear">AC</button>
+        <button class="btn gray" id="plus-minus">±</button>
+        <button class="btn gray" id="percent">%</button>
+        <button class="btn orange" data-operator="/">÷</button>
+
+        <button class="btn" data-number="7">7</button>
+        <button class="btn" data-number="8">8</button>
+        <button class="btn" data-number="9">9</button>
+        <button class="btn orange" data-operator="*">×</button>
+
+        <button class="btn" data-number="4">4</button>
+        <button class="btn" data-number="5">5</button>
+        <button class="btn" data-number="6">6</button>
+        <button class="btn orange" data-operator="-">−</button>
+
+        <button class="btn" data-number="1">1</button>
+        <button class="btn" data-number="2">2</button>
+        <button class="btn" data-number="3">3</button>
+        <button class="btn orange" data-operator="+">+</button>
+
+        <button class="btn zero" data-number="0">0</button>
+        <button class="btn" data-number=".">.</button>
+        <button class="btn orange" id="equals">=</button>
+      </div>
+
+      <!-- Scientific Functions Dropdown -->
+      <div class="scientific">
+        <label for="scientificSelect">Scientific Functions:</label>
+        <select id="scientificSelect">
+          <option value="">--Select--</option>
+          <option value="sin">sin</option>
+          <option value="cos">cos</option>
+          <option value="tan">tan</option>
+          <option value="log">log</option>
+          <option value="ln">ln</option>
+          <option value="sqrt">√</option>
+          <option value="sqr">x²</option>
+          <option value="recip">1/x</option>
+        </select>
+      </div>
+
+      <!-- Footer -->
+      <div id="author">Designed by Toni Onaderu</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
